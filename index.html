@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TVK - Login</title>
+
+  <link rel="shortcut icon" href="/Website/image/TVK logo.webp" type="image/x-icon">
+
+  <!-- Bootstrap CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+</head>
+
+<body class="bg-warning">
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-dark bg-danger">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">TVK</a>
+      <a href="register.html" class="btn btn-outline-light">Register</a>
+    </div>
+  </nav>
+
+  <!-- Login Form -->
+  <div class="container d-flex justify-content-center align-items-center mt-5">
+    <div class="col-md-5 border border-dark p-4 bg-danger text-light rounded">
+
+      <h1 class="text-center mb-4">LOGIN FORM</h1>
+
+      <form action="dashboard.html" method="post">
+
+        <div class="mb-3">
+          <label for="userid" class="form-label">USER ID</label>
+          <input
+            type="text"
+            id="userid"
+            name="userid"
+            class="form-control text-center"
+            placeholder="ENTER YOUR VALID ID"
+            required
+          />
+        </div>
+
+        <div class="mb-3">
+          <label for="password" class="form-label">PASSWORD</label>
+          <input
+            type="password"
+            id="password"
+            name="password"
+            class="form-control text-center"
+            placeholder="ENTER YOUR PASSWORD"
+            required
+          />
+        </div>
+
+        <div class="text-center">
+          <button type="submit" class="btn btn-success px-4">
+            LOGIN
+          </button>
+        </div>
+
+      </form>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+  </script>
+
+</body>
+</html>

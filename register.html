@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TVK - Register</title>
+
+  <link rel="shortcut icon" href="/Website/image/TVK logo.webp" type="image/x-icon">
+
+  <!-- Bootstrap CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+</head>
+
+<body class="bg-warning">
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-dark bg-danger">
+  <div class="container-fluid">
+    <a class="navbar-brand fw-bold" href="#">TVK</a>
+    <a href="index.html" class="btn btn-outline-light">LOGIN</a>
+  </div>
+</nav>
+
+<!-- REGISTER FORM -->
+<div class="container d-flex justify-content-center mt-5">
+  <div class="col-md-6 bg-secondary text-white p-4 rounded">
+
+    <h1 class="text-center mb-4">REGISTRATION FORM</h1>
+
+    <form action="dashboard.html" method="post">
+
+      <div class="mb-3">
+        <label for="name" class="form-label">USERNAME</label>
+        <input type="text" id="name" name="name" class="form-control" required>
+      </div>
+
+      <div class="mb-3">
+        <label for="password" class="form-label">PASSWORD</label>
+        <input type="password" id="password" name="password" class="form-control" required>
+      </div>
+
+      <div class="mb-3">
+        <label for="dob" class="form-label">DATE OF BIRTH</label>
+        <input type="date" id="dob" name="dob" class="form-control" required>
+      </div>
+
+      <div class="mb-3">
+        <label for="age" class="form-label">AGE</label>
+        <input type="number" id="age" name="age" class="form-control">
+      </div>
+
+      <div class="mb-3">
+        <label for="phone" class="form-label">PHONE NUMBER</label>
+        <input type="tel" id="phone" name="phone" class="form-control">
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label d-block">GENDER</label>
+        <div class="form-check form-check-inline">
+          <input class="form-check-input" type="radio" name="gender" id="male" value="male" required>
+          <label class="form-check-label" for="male">Male</label>
+        </div>
+        <div class="form-check form-check-inline">
+          <input class="form-check-input" type="radio" name="gender" id="female" value="female" required>
+          <label class="form-check-label" for="female">Female</label>
+        </div>
+      </div>
+
+      <div class="mb-3 form-check">
+        <input type="checkbox" id="isMajor" name="isMajor" class="form-check-input" required>
+        <label for="isMajor" class="form-check-label">I am 18+ (Major)</label>
+      </div>
+
+      <div class="mb-3">
+        <label for="address" class="form-label">ADDRESS</label>
+        <textarea id="address" name="address" class="form-control"></textarea>
+      </div>
+
+      <div class="mb-3">
+        <label for="distance" class="form-label">DISTANCE TO TVK OFFICE (KM)</label>
+        <input type="range" id="distance" name="distance" class="form-range" min="0" max="100">
+      </div>
+
+      <div class="mb-3">
+        <label for="district" class="form-label">DISTRICT</label>
+        <select id="district" name="district" class="form-select" required>
+          <option value="">-- Select District --</option>
+          <option value="Erode">ERODE</option>
+          <option value="Salem">SALEM</option>
+          <option value="Madurai">MADURAI</option>
+          <option value="Theni">THENI</option>
+        </select>
+      </div>
+
+      <div class="mb-3">
+        <label for="email" class="form-label">EMAIL</label>
+        <input type="email" id="email" name="email" class="form-control" required>
+      </div>
+
+      <div class="mb-3">
+        <label for="verify" class="form-label">VERIFICATION CODE</label>
+        <input type="number" id="verify" name="verify" class="form-control" required>
+      </div>
+
+      <div class="text-center">
+        <button type="submit" class="btn btn-dark px-4">REGISTER</button>
+      </div>
+
+    </form>
+  </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
